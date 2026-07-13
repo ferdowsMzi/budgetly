@@ -1,0 +1,9 @@
+{
+  "app": {
+    "title": "باجتلی"
+  },
+  "dashboard": {
+    "totalIncome": "کل درآمد",
+    "totalExpense": "کل هزینه"
+  }
+}

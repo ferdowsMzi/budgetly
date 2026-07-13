@@ -1,0 +1,9 @@
+{
+  "app": {
+    "title": "Budgetly"
+  },
+  "dashboard": {
+    "totalIncome": "Total Income",
+    "totalExpense": "Total Expense"
+  }
+}
